@@ -17,7 +17,8 @@ public static void main(String[] args) {
 
         if (socio == 's') {
         descuento += 5;
-        } else if (efectivo == 's') {
+        } 
+        else if (efectivo == 's') {
         descuento += 2;
         } else{
             descuento = 0;
